@@ -1,4 +1,4 @@
-- [Home](/Home)
+- [Home](https://github.com/phillyai/Grid/wiki/Home)
 - Grid.Framework
   - Grid.Framework.GameObject
   - Grid.Framework.Component
